@@ -1,0 +1,19 @@
+node_modules
+dist
+test-results
+playwright-report
+screenshots
+
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+.npmrc
+*.pem
+*.key
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

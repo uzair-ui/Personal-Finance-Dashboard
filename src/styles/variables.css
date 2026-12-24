@@ -1,0 +1,105 @@
+:root {
+  color-scheme: light;
+
+  /* Surfaces */
+  --bg: #f4f6f9;
+  --surface: #ffffff;
+  --surface-sunken: #f1f4f8;
+  --surface-hover: #f7f9fb;
+  --navy: #12213d;
+  --navy-raised: #1d3056;
+  --on-navy: #ffffff;
+  --on-navy-muted: #a9b6cf;
+
+  /* Ink and lines */
+  --text: #14203a;
+  --text-muted: #5a667c;
+  --border: #e1e6ee;
+  --border-strong: #c7cfdc;
+
+  /* Actions */
+  --primary: #1c3566;
+  --primary-hover: #142849;
+  --on-primary: #ffffff;
+  --focus: #2f63c8;
+
+  /* Meaning. The three chart hues pass colour-vision checks as a set. */
+  --income: #067a5b;
+  --expense: #f0786a;
+  --savings: #2f63c8;
+  --income-text: #067a5b;
+  --expense-text: #b83a2e;
+  --warning: #c98a00;
+  --warning-text: #875a00;
+  --info-text: #2453ab;
+  --income-soft: #e3f4ee;
+  --expense-soft: #fdecea;
+  --warning-soft: #fcf2dc;
+  --info-soft: #e8eefb;
+  --neutral-soft: #eceff4;
+  --danger: #b83a2e;
+  --danger-hover: #9a2e24;
+
+  --chart-grid: #e8ecf2;
+  --chart-axis: #c7cfdc;
+  --chart-reference: #9aa7bc;
+
+  /* Shape, depth, motion */
+  --radius-s: 8px;
+  --radius: 10px;
+  --radius-l: 16px;
+  --shadow: 0 1px 2px rgb(18 33 61 / 5%);
+  --shadow-l: 0 20px 50px -12px rgb(18 33 61 / 28%);
+  --ease: 160ms cubic-bezier(0.2, 0, 0, 1);
+
+  /* Layout */
+  --sidebar: 244px;
+  --topbar: 68px;
+  --gutter: 32px;
+  --gap: 20px;
+
+  --font: 'Figtree Variable', system-ui, -apple-system, 'Segoe UI', sans-serif;
+}
+
+:root[data-theme='dark'] {
+  color-scheme: dark;
+
+  --bg: #0b1220;
+  --surface: #131c2e;
+  --surface-sunken: #1a2539;
+  --surface-hover: #18233a;
+  --navy: #0e1729;
+  --navy-raised: #1f2f4e;
+
+  --text: #e8edf6;
+  --text-muted: #9dabc2;
+  --border: #243149;
+  --border-strong: #3a4a67;
+
+  --primary: #3f70d0;
+  --primary-hover: #4f80dd;
+  --on-primary: #ffffff;
+  --focus: #7ba5f5;
+
+  --income: #17a67e;
+  --expense: #e8675a;
+  --savings: #5b8def;
+  --income-text: #4ccda4;
+  --expense-text: #f59185;
+  --warning: #d99a1c;
+  --warning-text: #ecb84d;
+  --info-text: #8fb3f8;
+  --income-soft: #12332f;
+  --expense-soft: #3a2229;
+  --warning-soft: #352b1b;
+  --info-soft: #1b2d50;
+  --neutral-soft: #222e45;
+  --danger: #cf4a3d;
+  --danger-hover: #dd5a4d;
+
+  --chart-grid: #212d44;
+  --chart-axis: #3a4a67;
+  --chart-reference: #6b7b98;
+  --shadow: none;
+  --shadow-l: 0 20px 50px -12px rgb(0 0 0 / 65%);
+}
